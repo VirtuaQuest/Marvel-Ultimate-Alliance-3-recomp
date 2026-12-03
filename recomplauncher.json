@@ -3,17 +3,6 @@
   "format": 1,
   "name": "MUA3 Recomp",
   "repo": "VirtuaQuest/Marvel-Ultimate-Alliance-3-recomp",
-  "min": "0.90.0-beta.36",
-  "requires": [
-    "start",
-    "setup",
-    "exit_codes",
-    "settings.ini",
-    "settings.choices",
-    "settings.slider",
-    "settings.groups",
-    "settings.bindings"
-  ],
   "inputs": [
     {
       "id": "base",
@@ -71,8 +60,7 @@
       "--dlc={input:dlc}",
       "--keys={input:keys}"
     ],
-    "label": "Recompiling MUA3 from your copy for your PC (20 to 40 minutes)",
-    "timeout": 7200
+    "label": "Recompiling MUA3 from your copy for your PC (20 to 40 minutes)"
   },
   "start": {
     "program": ["mua3launcher.exe"],
